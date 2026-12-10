@@ -2,6 +2,34 @@
 
 Aplicación móvil multiplataforma desarrollada con Flutter para gestión de finanzas personales con integración de pagos Stripe.
 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+
+> **Project overview (EN):** Cross-platform mobile application for tracking personal finances, managing budgets and visualizing expenses, with Stripe payment integration.
+
+## Problema y objetivos
+
+PlaniCash es un proyecto académico colaborativo orientado a centralizar la gestión de las finanzas personales, facilitar el seguimiento de ingresos y gastos y apoyar la planificación mediante presupuestos. Este repositorio documenta el componente **Mobile App** del producto.
+
+## Ecosistema PlaniCash
+
+| Componente | Tecnologías |
+| --- | --- |
+| [Backend API](https://github.com/IngElmer10/planicash-api) | NestJS, TypeORM, PostgreSQL, Stripe |
+| **Mobile App (este repositorio)** | Flutter, Dart, Provider |
+| [Web Landing Page](https://github.com/IngElmer10/planicash-web) | Angular, TypeScript, SCSS |
+
+```mermaid
+flowchart LR
+    M[Mobile - Flutter] -->|REST API| A[Backend - NestJS]
+    W[Website - Angular] -->|Contact form| A
+    A --> D[(PostgreSQL)]
+    A --> S[Stripe]
+```
+
+Arquitectura lógica del producto según la documentación de sus componentes. Proyecto desarrollado por el equipo de SW2.
+
 ## Características principales
 
 - 🔐 **Autenticación segura** con JWT
@@ -31,7 +59,7 @@ Aplicación móvil multiplataforma desarrollada con Flutter para gestión de fin
 - Flutter SDK >= 3.27.0
 - Dart SDK >= 3.6.0
 - Android Studio / Xcode (para desarrollo móvil)
-- Backend API funcionando (ver repositorio backend)
+- Backend API funcionando (ver [repositorio backend](https://github.com/IngElmer10/planicash-api))
 
 ## Instalación
 
@@ -160,4 +188,4 @@ Desarrollado por el equipo de SW2 como proyecto de gestión financiera personal.
 
 ---
 
-**Construido con ❤️ usando NestJS**
+**Construido con ❤️ usando Flutter**
