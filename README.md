@@ -37,8 +37,8 @@ Aplicación móvil multiplataforma desarrollada con Flutter para gestión de fin
 
 1. **Clonar el repositorio**
 ```bash
-git clone https://github.com/IngElmer10/PlaniCash-AppMovil.git
-cd Sw2-Grupal-Movil-main
+git clone https://github.com/IngElmer10/planicash-mobile.git
+cd planicash-mobile
 ```
 
 2. **Instalar dependencias**
